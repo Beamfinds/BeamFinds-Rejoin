@@ -1,0 +1,214 @@
+@font-face {
+  font-family: "BfrManrope";
+  src: url("manrope.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+.bfr-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 80px;
+  z-index: 2147483000;
+  box-sizing: border-box;
+  width: min(760px, calc(100vw - 32px));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  padding: 18px 20px;
+  background: radial-gradient(ellipse at 90% 0%, rgba(98, 186, 255, 0.094), transparent 60%), #1a2029;
+  border: 1px solid #66768a;
+  border-radius: 8px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  color: #edf1f5;
+  font-family: "BfrManrope", "Manrope", "Segoe UI", sans-serif;
+  line-height: 1.6;
+  text-align: left;
+  pointer-events: auto;
+  opacity: 0;
+  transform: translate(-50%, 10px);
+  transition: opacity 300ms ease-out, transform 300ms ease-out;
+}
+
+.bfr-bar.bfr-shown {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.bfr-bar[hidden],
+.bfr-bar [hidden] {
+  display: none;
+}
+
+.bfr-text {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.bfr-product {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #62baff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.bfr-product svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+
+.bfr-busy .bfr-product svg {
+  animation: bfr-spin 1s linear infinite;
+}
+
+.bfr-title {
+  margin: 6px 0 2px;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.bfr-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #a1acba;
+  overflow-wrap: anywhere;
+}
+
+.bfr-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.bfr-dot {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 1px solid #66768a;
+}
+
+.bfr-chip {
+  padding: 2px 10px;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #edf1f5;
+  background: #11151b;
+  border: 1px solid #303843;
+  border-radius: 999px;
+}
+
+.bfr-actions {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.bfr-bar button {
+  appearance: none;
+  margin: 0;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 112px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 150ms ease-out, transform 150ms ease-out;
+}
+
+.bfr-bar .bfr-primary {
+  background: #62baff;
+  color: #0d1015;
+}
+
+.bfr-bar .bfr-primary:hover {
+  background: #539ed9;
+}
+
+.bfr-bar .bfr-secondary {
+  background: #1a2029;
+  border-color: #66768a;
+  color: #edf1f5;
+}
+
+.bfr-bar .bfr-secondary:hover {
+  background: #293440;
+}
+
+.bfr-bar button:active {
+  transform: translateY(1px);
+}
+
+.bfr-bar button:focus-visible {
+  outline: 2px solid #62baff;
+  outline-offset: 2px;
+}
+
+.bfr-bar button:disabled {
+  opacity: 0.5;
+  cursor: default;
+  transform: none;
+}
+
+.bfr-bar .bfr-primary:disabled:hover {
+  background: #62baff;
+}
+
+.bfr-bar .bfr-secondary:disabled:hover {
+  background: #1a2029;
+}
+
+@keyframes bfr-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 560px) {
+  .bfr-actions {
+    width: 100%;
+  }
+
+  .bfr-bar button {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bfr-bar,
+  .bfr-bar button {
+    transition: none;
+  }
+
+  .bfr-busy .bfr-product svg {
+    animation: none;
+  }
+}

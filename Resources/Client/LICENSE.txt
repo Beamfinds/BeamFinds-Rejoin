@@ -1,0 +1,46 @@
+BeamFinds License 1.0
+
+Copyright (c) 2026 BeamFinds. All rights reserved, except as allowed below.
+
+This license covers BeamFinds Rejoin: the BeamMP server plugin BeamFindsRejoin, the client mod beamfinds-rejoin.zip,
+their source files and the packs made from them (together "Rejoin"). By using, changing or sharing Rejoin you accept
+this license.
+
+1. Use
+   You may install and run Rejoin on any number of BeamMP servers, free of charge. This includes servers that take
+   donations, sell perks or are rented from a hosting company. A hosting company may preinstall Rejoin on servers it
+   rents out, as long as it does not charge extra for Rejoin.
+
+2. Players
+   BeamMP sends the client mod to every player who joins a server running Rejoin. Receiving that copy and running it in
+   BeamNG.drive is allowed for every player. Players do not have to accept anything.
+
+3. Changes
+   You may change Rejoin for use on your own servers, and BeamMP may send your changed client mod to the players who
+   join them. You may not share, publish, upload or sell a changed copy in any other way. You may not remove or change
+   the BeamFinds name in the bar, this license or the credits.
+
+4. Sharing
+   You may share the original, unchanged Rejoin files with anyone, as long as it is free of charge and this license file
+   stays with them.
+
+5. No selling
+   You may not sell Rejoin, charge for a download of it or access to it, put it behind a paywall, or include it in
+   anything that is sold. Running it on a paid or donation server, as allowed in section 1, does not count as selling
+   it.
+
+6. Names
+   "BeamFinds" and "BeamFinds Rejoin" are names of BeamFinds. This license does not let you use them, except to say
+   truthfully that your server runs BeamFinds Rejoin.
+
+7. Other parts
+   The Manrope font inside the client mod is under the SIL Open Font License 1.1, see the license text next to it.
+   BeamNG.drive and BeamMP stay under their own terms.
+
+8. Ending
+   If you break this license, your rights under it end. If you stop and put things right within 30 days after BeamFinds
+   tells you, they come back.
+
+9. No warranty
+   Rejoin is provided "as is", without warranty of any kind. As far as the law allows, BeamFinds is not liable for any
+   claim, damage or loss that comes from Rejoin or its use.
